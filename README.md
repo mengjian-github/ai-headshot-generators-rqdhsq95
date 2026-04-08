@@ -150,6 +150,20 @@ Multiple background options and personalization features accommodate different p
 
 ***
 
+***
+
+## **[HeadshotCraft](https://headshotcraft.com)**
+
+Turn one selfie into 50+ studio-quality professional headshots built for LinkedIn, resumes, and team pages.
+
+HeadshotCraft is a lighter-weight option for people who want professional-looking results fast without assembling a large training set. Instead of asking for 10, 15, or 20 selfies, it starts from a single selfie and generates 50+ headshots in under 2 minutes, which makes it especially well suited for solo founders, job seekers, and teams who want to test a new profile photo quickly.
+
+The positioning is straightforward: professional AI headshots for LinkedIn, resumes, and company profile pages, with a free starting point before upgrading. That makes it a practical fit for users who care less about an elaborate editing suite and more about getting a usable professional image fast.
+
+Pricing also stays simple. Users can try 3 free headshots with no credit card required, then upgrade to paid plans if they want the full output set or team usage. For cold-start users comparing options, that lower-friction trial is a real advantage.
+
+Compared with heavier headshot tools, HeadshotCraft feels more focused on speed, ease, and conversion into real professional use cases. If the need is "I need a stronger LinkedIn headshot today" rather than "I want a giant studio-style batch and deep post-edit controls," it deserves a place on this list.
+
 ## FAQ
 
 **How long does AI headshot generation typically take compared to traditional photography?**
